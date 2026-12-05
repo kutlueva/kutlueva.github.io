@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валентина Владимировна Кутлуева — исследователь, музейный педагог, публицист</title>
+    <style>
+        :root {
+            --bg-color: #faf9f6;
+            --card-bg: #ffffff;
+            --text-main: #222222;
+            --text-muted: #555555;
+            --accent: #2c4a3e;
+            --accent-hover: #1e332b;
+            --border-color: #e2e0d8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            font-size: 16px;
+        }
+        nav {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 14px 20px;
+        }
+        .nav-container {
+            max-width: 880px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav-brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: bold;
+            font-size: 1.15rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 16px; }
+        .nav-links a { text-decoration: none; color: var(--text-main); font-size: 0.9rem; }
+        .nav-links a:hover { color: var(--accent); text-decoration: underline; }
+        .container { max-width: 880px; margin: 0 auto; padding: 36px 20px 60px; }
+        .hero {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 32px;
+            margin-bottom: 44px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; margin-bottom: 8px; line-height: 1.25; }
+        .hero-subtitle { color: var(--accent); font-weight: 500; font-size: 1.05rem; margin-bottom: 16px; }
+        .hero-bio { color: var(--text-muted); margin-bottom: 24px; font-size: 0.98rem; }
+        .profile-links { display: flex; flex-wrap: wrap; gap: 10px; }
+        .btn { display: inline-block; padding: 8px 16px; border-radius: 5px; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+        .btn-primary { background-color: var(--accent); color: #ffffff; }
+        .btn-primary:hover { background-color: var(--accent-hover); }
+        .btn-outline { border: 1px solid var(--border-color); color: var(--text-main); background-color: var(--bg-color); }
+        .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+        section { margin-bottom: 48px; scroll-margin-top: 70px; }
+        h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; border-bottom: 2px solid var(--accent); padding-bottom: 8px; margin-bottom: 24px; }
+        .article-card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 6px; padding: 22px 24px; margin-bottom: 18px; }
+        .article-meta { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.03em; }
+        .article-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; margin-bottom: 10px; line-height: 1.35; }
+        .article-card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 14px; }
+        .article-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem; }
+        .article-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .article-links a:hover { text-decoration: underline; }
+        footer { text-align: center; color: var(--text-muted); font-size: 0.88rem; padding-top: 24px; border-top: 1px solid var(--border-color); }
+        @media (max-width: 600px) { .hero { padding: 22px; } .hero h1 { font-size: 1.65rem; } .nav-links { gap: 10px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="nav-brand">В. В. Кутлуева</a>
+            <div class="nav-links">
+                <a href="#articles">Научные статьи</a>
+                <a href="#essays">Очерки и интервью</a>
+                <a href="#books">Методические пособия</a>
+                <a href="#reading">О книгах и чтении</a>
+                <a href="#about">Обо мне и контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <h1>Валентина Владимировна Кутлуева</h1>
+            <div class="hero-subtitle">Научный сотрудник • Музейный педагог • Исследователь истории искусства</div>
+            <p class="hero-bio">
+                Научный сотрудник научно-экспозиционного отдела КГКП «Историко-культурный центр Первого Президента» (г. Темиртау, Казахстан). 
+                Сфера научных интересов: музейная педагогика, инклюзивная музейная среда, цифровые технологии и ИИ в культуре, консервация редких бумажных носителей, а также исследование творческого наследия художников Центрального Казахстана.
+            </p>
+            <div class="profile-links">
+                <a href="https://academia.edu" target="_blank" class="btn btn-primary">Academia.edu (11 работ)</a>
+                <a href="https://zenodo.org" target="_blank" class="btn btn-outline">Архив Zenodo (9 DOI)</a>
+                <a href="https://orcid.org" target="_blank" class="btn btn-outline">ORCID</a>
+                <a href="#about" class="btn btn-outline">Контакты</a>
+            </div>
+        </header>
+
+        <section id="articles">
+            <h2>Научные статьи</h2>
+            <article class="article-card">
+                <div class="article-meta">2024 • Атрибуция и история почты • Журнал MUSEUM.KZ</div>
+                <h3>Безмолвные свидетели прошлого: о чём повествует голубограмма начала ХХ-го века?</h3>
+                <p>Комплексная атрибуция редкого дореволюционного бланка «простой депеши» военно-голубиной почты на папиросной бумаге (1900–1909 гг.), история военно-голубиных станций Российской империи и Туркестана.</p>
+                <div class="article-links">
+                    <a href="https://doi.org" target="_blank">DOI: 10.59103/muzkz.2024.07.05 →</a>
+                    <a href="https://academia.edu" target="_blank">Читать на Academia.edu →</a>
+                </div>
+            </article>
+            <article class="article-card">
+                <div class="article-meta">2019 • История искусства и фотография • Сборник конференции</div>
+                <h3>Где жизнь и смерть переплелись в одно… Казахстан послесталинской поры – в исторической фотографии Николая Рыбецкого</h3>
+                <p>Исследование судьбы и творчества скульптора и фотохудожника Н. О. Рыбецкого, прошедшего Карлаг и запечатлевшего художественную жизнь Караганды 1950–1960-х годов. На основе личных интервью и семейных фотоархивов.</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Читать на Academia.edu →</a>
+                </div>
+            </article>
+            <article class="article-card">
+                <div class="article-meta">2017 • Музейная педагогика • Сборник конференции</div>
+                <h3>Детские музеи США: структура, опыт, цели, методы работы</h3>
+                <p>Анализ становления и педагогической концепции американских детских музеев (Бруклинский и Бостонский детские музеи, «Эксплораториум»), переход к интерактивным экспозициям («please touch») и перспективы их адаптации в Казахстане.</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Читать на Academia.edu →</a>
+                </div>
+            </article>
+            <article class="article-card">
+                <div class="article-meta">2017 • Музейная педагогика • Сборник конференции</div>
+                <h3>Особенности зарубежной музейно-педагогической практики</h3>
+                <p>Сравнительный обзор моделей взаимодействия музеев и школ в США, Великобритании и Германии, включая методику создания музейных «рабочих тетрадей» (Arbeitsheft) и виртуальных образовательных ресурсов.</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Читать на Academia.edu →</a>
+                </div>
+            </article>
+            <article class="article-card">
+                <div class="article-meta">2016 • Искусствоведение • Сборник «Бірлік өнерде»</div>
+                <h3>Особенности изобразительного языка Владимира Зуева в ксилографии</h3>
+                <p>Искусствоведческий анализ гравюры на дереве и экслибрисов художника Владимира Валентиновича Зуева, основанный на личном интервью автора с мастером.</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Читать на Academia.edu →</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="essays">
+            <h2>Очерки и интервью (не для печати)</h2>
+            <article class="article-card">
+                <div class="article-meta">Персональное СМИ • Публицистика, технологии и краеведение</div>
+                <h3>Авторская колонка: музейное закулисье, ИИ и полные версии интервью</h3>
+                <p>Здесь собраны лонгриды и исследования, выходящие за рамки строгих конференц-сборников: разборы цифровых технологий и ИИ в музеях, краеведческие расследования и полные расшифровки бесед с художниками.</p>
+                <div class="article-links">
+                    <a href="#about">Связаться с автором →</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="books">
+            <h2>Методические пособия</h2>
+            <article class="article-card">
+                <div class="article-meta">2026 • Учебно-методическое издание (рус. / каз.) • Переиздание</div>
+                <h3>В помощь руководителю школьного музея / Мектеп музейінің басшысына көмек</h3>
+                <p>Практическое пособие по созданию школьного музея, учету и хранению фондов, научному и художественному проектированию экспозиции и оформлению этикетажа. Дополнено кратким словарем музейных терминов. Рекомендовано Научным советом ИКЦ ПП.</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Открыть в разделе Books на Academia.edu →</a>
+                </div>
+            </article>
+            <article class="article-card">
+                <div class="article-meta">2026 • Методические рекомендации (каз. / рус.) • Переиздание</div>
+                <h3>Экскурсия жетекшісі шеберлігі / Мастерство экскурсовода: краткие рекомендации</h3>
+                <p>Двуязычное методическое пособие по подготовке, построению и проведению музейных экскурсий для разных возрастных групп, отработке рассказа на экспозиции и формированию «портфеля экскурсовода».</p>
+                <div class="article-links">
+                    <a href="https://academia.edu" target="_blank">Открыть в разделе Books на Academia.edu →</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="reading">
+            <h2>О книгах и чтении</h2>
+            <article class="article-card">
+                <div class="article-meta">Литературные заметки • Марафон «Читающая нация»</div>
+                <h3>Вдумчивые рецензии и эссе о прочитанных книгах</h3>
+                <p>Раздел для подробных разборов исторической, биографической, краеведческой и художественной литературы, написанных в рамках книжного марафона и личных читательских наблюдений.</p>
+                <div class="article-links">
+                    <a href="#about">Поделиться рекомендацией книги →</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="about">
+            <h2>Обо мне и контакты</h2>
+            <div class="article-card">
+                <p>
+                    Занимаюсь научно-исследовательской, экспозиционно-выставочной и методической работой в Историко-культурном центре Первого Президента (г. Темиртау, пр. Республики, 40). 
+                    Открыта к профессиональному сотрудничеству, обмену опытом в области музейной педагогики, атрибуции и консервации фондов, истории изобразительного искусства Казахстана и внедрения цифровых технологий в музейную практику.
+                </p>
+                <p style="margin-bottom: 0;">
+                    <strong>Научные профили и связь:</strong><br>
+                    • E-mail: <a href="mailto:V.Kutlueva@mail.ru" style="color: var(--accent);">V.Kutlueva@mail.ru</a><br>
+                    • Academia.edu: <a href="https://academia.edu" target="_blank" style="color: var(--accent);">independentresearcher.academia.edu/ValentinaKutlueva</a><br>
+                    • Архив Zenodo (9 публикаций с DOI): поиск по автору <em>Кутлуева В.В.</em> / <em>Kutluyeva V.V.</em>
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            © 2016–2026 Валентина Владимировна Кутлуева. Все права защищены.
+        </footer>
+    </div>
+</body>
+</html>
